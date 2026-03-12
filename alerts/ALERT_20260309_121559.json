@@ -1,0 +1,30 @@
+{
+  "alert_id": "ALERT_20260309_121559",
+  "timestamp": "2026-03-09T12:15:59.024458",
+  "image_file": "test_satellite.jpg",
+  "alert_level": "CRITICAL",
+  "total_detections": 1,
+  "detections": [
+    {
+      "disaster_type": "Cyclone",
+      "confidence": 98.6,
+      "severity": "CRITICAL",
+      "bbox": {
+        "x1": 0,
+        "y1": 0,
+        "x2": 369,
+        "y2": 266
+      },
+      "center_x_pct": 50.0,
+      "center_y_pct": 50.0,
+      "area_pct": 99.9
+    }
+  ],
+  "llm_report": "Here is the structured emergency alert:\n\n**SITUATION SUMMARY**\nA powerful cyclone has been detected in the satellite image, posing a significant threat to the affected area. The cyclone is expected to make landfall, causing widespread damage and disruption.\n\n**THREAT LEVEL**\nCRITICAL\nReason: The cyclone's severity and proximity to populated areas pose a high risk of loss of life and property.\n\n**IMMEDIATE ACTIONS**\n\u2022 Evacuate all personnel and non-essential personnel from the affected area immediately.\n\u2022 Activate emergency response protocols and alert relevant authorities.\n\u2022 Conduct a thorough damage assessment and prioritize critical infrastructure protection.\n\n**AFFECTED AREA**\nThe affected area is approximately 99.9% of the visible satellite area, with the cyclone's center located at 50.0% from the left and 50.0% from the top.\n\n**NEXT MONITORING STEPS**\nIn the next 6-24 hours, continue to monitor the cyclone's movement and intensity, with a focus on the following:\n\u2022 Track the cyclone's trajectory and potential landfall points.\n\u2022 Monitor weather radar and ground-based sensors for updates on the cyclone's strength and size.\n\u2022 Prepare for potential secondary hazards, such as flooding and power outages.",
+  "model_info": {
+    "yolo_map50": "99.06%",
+    "llm": "llama3:latest",
+    "offline": true
+  },
+  "annotated_image": "alerts/images/ALERT_20260309_121559.jpg"
+}
